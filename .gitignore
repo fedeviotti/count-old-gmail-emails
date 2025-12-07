@@ -1,0 +1,6 @@
+node_modules/
+
+# Ignore Google OAuth credentials
+# These files contain sensitive information and should not be committed to version control
+client_secret_980452792656-cferh025q1q2e3fgloqic8ph1eumm65m.apps.googleusercontent.com.json
+token.json

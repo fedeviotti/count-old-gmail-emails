@@ -1,0 +1,22 @@
+{
+  "name": "count-old-gmail-emails",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Script to count Gmail emails older than specified years",
+  "main": "count-old-emails.js",
+  "scripts": {
+    "start": "node count-old-emails.js",
+    "start:with-attachments": "node count-old-emails.js --with-attachments",
+    "start:with-size": "node count-old-emails.js --with-size",
+    "start:delete": "node count-old-emails.js --delete",
+    "start:with-attachments-with-size": "node count-old-emails.js --with-attachments --with-size",
+    "start:delete-with-attachments": "node count-old-emails.js --delete --with-attachments",
+    "start:delete-with-size": "node count-old-emails.js --delete --with-size",
+    "start:delete-with-attachments-with-size": "node count-old-emails.js --delete --with-attachments --with-size"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  }
+}
+
+
